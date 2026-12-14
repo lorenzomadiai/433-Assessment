@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1090" viewBox="0 0 960 1090" role="img" aria-labelledby="title desc">
+<title id="title">POST /publish</title><desc id="desc">Decide whether to publish, update or skip an incoming article.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#475569"/></marker></defs>
+<rect width="960" height="1090" rx="18" fill="#F8FAFC"/>
+<text x="44" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" text-anchor="start" dominant-baseline="auto" fill="#0F172A">POST /publish</text>
+<text x="44" y="83" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" dominant-baseline="auto" fill="#475569">Decide whether to publish, update or skip an incoming article.</text>
+<rect x="44" y="106" width="14" height="14" rx="3" fill="#0F766E" stroke="#0F766E" stroke-width="2"/>
+<text x="68" y="119" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" dominant-baseline="auto" fill="#0F172A">Multilingual MiniLM-L12-v2</text>
+<rect x="324" y="106" width="14" height="14" rx="3" fill="#6D28D9" stroke="#6D28D9" stroke-width="2"/>
+<text x="348" y="119" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" text-anchor="start" dominant-baseline="auto" fill="#0F172A">GPT-OSS-20B (Groq)</text>
+<path d="M500 210 V250" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M670 282.5 H720" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M830 315 V407.5 H670" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M500 315 V375" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M500 440 V485" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M500 550 V595" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M500 655 V705" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M670 625 H875 V870" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M380 780 L140 870" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M460 780 L370 870" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M540 780 L600 870" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M620 780 L785 870" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M140 950 V985" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M370 950 V985" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M600 950 V985" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M830 950 V985" fill="none" stroke="#475569" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="330" y="150" width="340" height="60" rx="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="500.0" y="180.0" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#000000">Incoming article</text>
+<rect x="330" y="250" width="340" height="65" rx="12" fill="#FFF3E0" stroke="#E65100" stroke-width="2"/>
+<text x="500.0" y="269.5" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#000000">Is the article written</text>
+<text x="500.0" y="295.5" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#000000">in English?</text>
+<text x="695" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" dominant-baseline="auto" fill="#334155">No</text>
+<text x="525" y="345" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="start" dominant-baseline="middle" fill="#334155">Yes</text>
+<rect x="720" y="250" width="220" height="65" rx="12" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+<text x="830.0" y="269.5" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#0F172A">LLM agent</text>
+<text x="830.0" y="295.5" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" dominant-baseline="middle" fill="#334155">Translation task</text>
+<rect x="330" y="375" width="340" height="65" rx="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="2"/>
+<text x="500.0" y="407.5" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#0F172A">Create embeddings</text>
+<rect x="330" y="485" width="340" height="65" rx="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="500.0" y="504.5" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#000000">Find related articles</text>
+<text x="500.0" y="530.5" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" dominant-baseline="middle" fill="#000000">Using cosine similarity</text>
+<rect x="330" y="595" width="340" height="60" rx="12" fill="#FFF3E0" stroke="#E65100" stroke-width="2"/>
+<text x="500.0" y="625.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#000000">Related articles found?</text>
+<text x="540" y="683" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" dominant-baseline="auto" fill="#334155">Yes</text>
+<text x="770" y="610" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" dominant-baseline="auto" fill="#334155">No</text>
+<rect x="330" y="705" width="340" height="75" rx="12" fill="#EDE9FE" stroke="#6D28D9" stroke-width="2"/>
+<text x="500.0" y="729.5" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#0F172A">LLM agent</text>
+<text x="500.0" y="755.5" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" dominant-baseline="middle" fill="#334155">Classification task</text>
+<rect x="40" y="870" width="200" height="80" rx="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="140.0" y="910.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" dominant-baseline="middle" fill="#000000">Redundant</text>
+<rect x="270" y="870" width="200" height="80" rx="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="370.0" y="897.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" dominant-baseline="middle" fill="#000000">Same story</text>
+<text x="370.0" y="923.0" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" dominant-baseline="middle" fill="#000000">New information</text>
+<rect x="500" y="870" width="200" height="80" rx="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="600.0" y="897.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" dominant-baseline="middle" fill="#000000">Facts</text>
+<text x="600.0" y="923.0" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" dominant-baseline="middle" fill="#000000">contradiction</text>
+<rect x="730" y="870" width="200" height="80" rx="12" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<text x="830.0" y="910.0" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" dominant-baseline="middle" fill="#000000">New story</text>
+<rect x="40" y="985" width="200" height="70" rx="12" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+<text x="140.0" y="1020.0" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#000000">Skip</text>
+<rect x="270" y="985" width="200" height="70" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="2"/>
+<text x="370.0" y="1020.0" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#000000">Update</text>
+<rect x="500" y="985" width="200" height="70" rx="12" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+<text x="600.0" y="1020.0" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#000000">Skip</text>
+<rect x="730" y="985" width="200" height="70" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="2"/>
+<text x="830.0" y="1020.0" font-family="Segoe UI, Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" dominant-baseline="middle" fill="#000000">Publish</text>
+</svg>
